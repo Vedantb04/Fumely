@@ -1,0 +1,25 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"eyebrow": {
+				"__TYPE__": "FieldContent",
+				"value": "heat",
+				"type": "Text"
+			},
+			"text": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Esse cupidatat occaecat ad sint eu. Incididunt cillum eu aliquip eu commodo incididunt eu do. Cupidatat non deserunt sit pariatur aliquip cupidatat ad pariatur mollit anim deserunt magna duis irure proident."
+						}
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]
